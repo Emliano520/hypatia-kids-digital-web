@@ -1,0 +1,1896 @@
+--- PAGE 1 ---
+LINEAMIENTOS PARA EL 
+REPORTE DE ESTADÍAS
+ENERO
+ -
+ A
+ BRIL
+ 202
+ 6
+6 DE ENERO AL 17 DE ABRIL DE 2026
+
+
+--- PAGE 2 ---
+Objetivo
+▪
+ Estandarizar y homogeneizar los contenidos 
+considerados para el reporte de estadías en los distintos 
+programas educativos de la DATID.
+
+--- PAGE 3 ---
+Notas
+▪
+ Los elementos del documento no descritos en esta 
+presentación se consideran suficientemente explícitos.
+▪
+ Por cuestión de espacio en la presentación, algunos 
+ejemplos se encuentran reducidos al contenido esencial 
+para representar la idea del contenido.
+
+--- PAGE 4 ---
+Sobre el formato del documento
+▪
+ En la sección de estadías de la página de la UTEZ, 
+encontrarás el archivo 
+DATID_Guia_de_reporte_de_estadia_2025 
+ que debe 
+utilizarse para la redacción del reporte de estadías.
+▪
+ Se debe trabajar el archivo descargado en la 
+computadora del alumno. 
+ NO SE DEBE TRABAJAR EN 
+DRIVE
+ , ya que esto altera el formato del documento.
+▪
+ Se debe utilizar 
+ Office 2019 en adelante
+ .
+
+--- PAGE 5 ---
+Estilos del formato de reporte
+▪
+ Este archivo incluye 5 estilos definidos para títulos y 
+texto del contenido, que son:
+–
+ Título 1: 
+ para los títulos de capítulo.
+–
+ Título 2: 
+ para los títulos de segundo nivel. Por ejemplo: 
+ 1.2
+–
+ Título 3: 
+ para los títulos de tercer nivel. Por ejemplo: 
+ 1.2.1
+–
+ Descripción: 
+ para los títulos de figuras y tablas.
+–
+ Normal: 
+ para el texto del contenido.
+
+
+--- PAGE 6 ---
+Estilos del formato de reporte
+▪
+ Todo el texto debe tener colocado uno de estos estilos, según 
+corresponda.
+▪
+ Se deben utilizar los estilos para que, al actualizar los índices 
+de contenido, se adopten adecuadamente los textos 
+colocados como títulos y se indiquen las páginas donde se 
+encuentran.
+▪
+ Los títulos del índice de contenido deben ser los únicos 
+elementos numerados.
+▪
+ Ver el vídeo: 
+ Insertar título y actualizar índice de contenido
+ .
+
+
+--- PAGE 7 ---
+Portada
+▪
+ Toda la portada deberá estar escrita en mayúsculas.
+▪
+ Se deben elegir las palabras que definan correctamente 
+a los asesores empresarial y universitario (asesor o 
+asesora, universitario o universitaria).
+▪
+ Se debe colocar correctamente el nombre del programa 
+educativo.
+–
+ Los nombres de programas que no tienen área se colocan en 
+tamaño 16.
+–
+ Los nombres de programas que tienen área deben seguir la 
+regla anterior y colocar el área en tamaño 14. 
+
+--- PAGE 8 ---
+Programas educativos para la portada
+
+
+--- PAGE 9 ---
+Programas educativos para la portada
+
+--- PAGE 10 ---
+Nombre del proyecto y grado
+▪
+ Es necesario que la portada tenga centrados tanto el 
+nombre del proyecto como el grado.
+▪
+ Esto implica que no solo debe estar centrado 
+horizontalmente, sino también verticalmente en el 
+espacio que corresponde a cada texto (área blanca para 
+el nombre del proyecto y área azul para grado).
+
+--- PAGE 11 ---
+Nombre del proyecto y grado
+Centrado 
+verticalmente 
+en esta área
+Centrado 
+verticalmente 
+en esta área
+
+--- PAGE 12 ---
+Nombre del proyecto y grado
+▪
+ Evitar...
+
+--- PAGE 13 ---
+Lugar y fecha del reporte
+▪
+ El lugar y fecha para el reporte se encuentra en la parte 
+inferior de la portada.
+▪
+ Se debe verificar que el 
+ mes  
+que se indica sea 
+ un mes 
+posterior a la finalización de la estadía
+ .
+
+--- PAGE 14 ---
+Formato del documento
+▪
+ Los márgenes del documento serán de 3cm. a la 
+izquierda, 2.5 cm. a la derecha, superior e inferior.
+▪
+ No se deberá incluir ninguna leyenda (ni líneas, ni títulos 
+de trabajos, ni nombre del alumno) de encabezado.
+▪
+ El pie de página solo deberá contener el número de la 
+página fuente arial 10, alineado a la derecha.
+
+--- PAGE 15 ---
+Cantidad de páginas
+▪
+ Las páginas del documento empiezan a contar después 
+de la portada, que se considera la página 0, pero el 
+número de página se hace visible hasta el Capítulo 1.
+▪
+ La cantidad de páginas que deberá contener el reporte 
+de estadía será de 40 como mínimo, las cuáles 
+ se 
+empiezan a contar a partir de la 
+ primera página del 
+Capítulo 1  
+y hasta la 
+ última página del capítulo 4
+ . No 
+se consideran portada, índices, agradecimientos, 
+resumen, referencias o anexos.
+▪
+ Por ejemplo: un reporte que 
+ inicia  
+en la página 
+ 8  
+deberá 
+terminar
+ , al menos, en la página 
+ 47
+ .
+
+--- PAGE 16 ---
+Cantidad de páginas
+▪
+ Ver el vídeo: 
+ Cambiar número de página
+ . 
+
+
+--- PAGE 17 ---
+Saltos de línea
+▪
+ Se coloca un salto de línea entre título y párrafo; y entre 
+párrafo y párrafo.
+▪
+ Las imágenes y las tablas se consideran parte del texto o 
+un párrafo. Si una imagen se encuentra seguida de una 
+tabla, o viceversa, se coloca un salto de línea entre ellas.
+▪
+ Se colocarán dos saltos de línea entre párrafo y título 
+siguiente.
+
+--- PAGE 18 ---
+Saltos de línea
+▪
+ Es necesario que el texto tope con el margen inferior de 
+la página. Si no se cumple, es necesario complementar 
+la redacción previa.
+▪
+ Esto también aplica cuando un título queda solo al final 
+de una página. Si esto sucede, se deberá complementar 
+la redacción previa para que el título pase a la siguiente 
+página.
+
+--- PAGE 19 ---
+Saltos de línea
+1 salto de línea
+2 saltos de línea
+Espacio restante al final de la hoja
+Decidir con base en los escenarios descritos en la diapositiva anterior
+1 salto de línea
+
+--- PAGE 20 ---
+Estructura general del reporte
+Portada
+Contenido
+Índice de figuras
+Índice de tablas
+Agradecimientos
+Resumen
+Summary
+Capítulo 1. Descripción del proyecto 
+Capítulo 2. Marco de referencia
+Capítulo 3. Desarrollo
+Capítulo 4. Conclusiones 
+Referencias
+Anexos
+
+--- PAGE 21 ---
+Índice de contenido
+▪
+ Los títulos del índice de contenido corresponden con los 
+textos colocados en el documento con los estilos Título 1, 
+Título 2 y Título 3.
+▪
+ Si se decide no colocar agradecimientos, es necesario 
+remover la leyenda del índice.
+▪
+ Los anexos 
+ NO  
+son opcionales.
+▪
+ Los anexos no se colocan numerados en el índice.
+
+--- PAGE 22 ---
+Agradecimientos
+▪
+ El texto de agradecimientos es libre a elección del 
+estudiante.
+▪
+ No deberán exceder 1 cuartilla.
+
+--- PAGE 23 ---
+Resumen
+▪
+ Redactado para 
+ captar la atención 
+ del lector.
+▪
+ Debe responder a las preguntas:
+–
+ ¿Qué se hizo?
+–
+ ¿Cómo se hizo?
+–
+ ¿Qué impacto tuvo en la empresa?
+▪
+ También, debe incluir la estructura del documento.
+▪
+ No deberá exceder 2 cuartillas.
+
+--- PAGE 24 ---
+Summary
+▪
+ Evitar que se coloque la traducción directa realizada por 
+una herramienta tecnológica poco confiable, como 
+Google Translator.
+▪
+ Se recomienda que se realice una traducción propia por 
+el alumno y que se asista con un profesor de inglés, en 
+los 
+ horarios de asesoría
+ , para que apoye con la revisión 
+del texto traducido.
+▪
+ NO  
+se debe esperar que el profesor de inglés tome el 
+texto en español y lo traduzca por el alumno.
+
+--- PAGE 25 ---
+Capítulo 1. Descripción del proyecto
+1.1 Datos generales de la empresa
+1.2 Antecedentes del proyecto
+1.3 Objetivo general
+1.4 Objetivos específicos
+1.5 Justificación
+1.6 Alcances
+1.7 Restricciones
+
+--- PAGE 26 ---
+Capítulo 1. Descripción del proyecto
+▪
+ 1.1. Datos generales de la empresa
+▪
+ Se debe redactar la descripción de la empresa 
+verificando que dentro de la redacción se incluyan:
+–
+ Nombre de la empresa
+–
+ Actividades que realiza la empresa
+–
+ Dirección
+–
+ Tamaño (por número de empleados o por categoría de 
+acuerdo con la Secretaría de Economía)
+–
+ Asesor empresarial
+
+--- PAGE 27 ---
+BeeckerCo  
+ es  
+ una  
+ empresa  
+ especializada  
+ en  
+ ofrecer  
+productos  
+ y 
+ servicios  
+ utilizando  
+ tecnología  
+ de  
+automatización  
+ de  
+ procesos  
+ utilizando  
+ BPM,  
+ ODM  
+ y 
+ RPA  
+para  
+ mejorar  
+ de  
+ forma  
+ eficaz  
+ la  
+ productividad  
+ de  
+ los  
+usuarios  
+y 
+convertir  
+esa  
+productividad  
+en  
+mejores  
+prácticas  
+para  
+ mejorar  
+ el  
+ mercado  
+ financiero
+ . 
+ BeeckerCo  
+ diseña  
+herramientas,  
+ recursos  
+ y 
+ crea  
+ los  
+ servicios  
+ de  
+ apoyo  
+ a 
+medida,  
+ teniendo  
+ en  
+ cuenta  
+ las  
+ necesidades,  
+ objetivos  
+ y 
+consideraciones  
+ relevantes,  
+ como  
+ la  
+ seguridad  
+ y 
+rendimiento
+ .
+Aquí se coloca el logo de la empresa
+con su respectivo título
+EJEMPLO
+
+--- PAGE 28 ---
+Se  
+ encuentra  
+ ubicada  
+ en  
+ calle  
+ Pericón  
+ 501
+, 
+ Piso  
+ 2
+, 
+ Colonia  
+Miraval,  
+ Cuernavaca,  
+ Morelos  
+ C
+ . 
+ P
+ . 
+ 62270  
+ frente  
+ a 
+ la  
+ unidad  
+Deportiva  
+del  
+Miraval
+ . 
+Beeckerco  
+cuenta  
+con  
+un  
+total  
+de  
+150 
+empleados,  
+ los  
+ cuales  
+ están  
+ distribuidos  
+ en  
+ diferentes  
+áreas
+ : 
+recursos  
+humanos,  
+finanzas,  
+testing
+ , 
+soporte  
+técnico,  
+desarrollo,  
+así  
+como  
+en  
+el  
+área  
+de  
+capacitación
+ .
+Este  
+ proyecto  
+ se  
+ realizará  
+ bajo  
+ la  
+ tutela  
+ de  
+ la  
+ Lic
+ . 
+ Mariana  
+Miguel  
+ Moreno,  
+ Licenciada  
+ en  
+ Lenguas  
+ extranjeras  
+ por  
+ la  
+Universidad  
+ Autónoma  
+ del  
+ Estado  
+ de  
+ México  
+ (UAEM),  
+ que  
+actualmente  
+ desempeña  
+ el  
+ cargo  
+ de  
+ coordinadora  
+ de  
+vinculación
+ .
+EJEMPLO
+
+--- PAGE 29 ---
+Capítulo 1. Descripción del proyecto
+1.2 Antecedentes del proyecto
+▪
+ Debe incluir los antecedentes del proyecto y deben estar 
+relacionados con las actividades de la empresa, descritas 
+en la sección anterior.
+
+--- PAGE 30 ---
+Capítulo 1. Descripción del proyecto
+1.2 Antecedentes del proyecto
+▪
+ Se debe considerar que la empresa con la que se 
+trabajará puede tener la necesidad de desarrollar el 
+proyecto porque (sin estar limitado a):
+–
+ Tiene un cliente con una necesidad.
+–
+ Ayuda a la causa de un fin social (para empresas socialmente 
+responsables)
+–
+ Necesita experimentar nuevas tecnologías, métodos, etc.
+
+--- PAGE 31 ---
+Actualmente,  
+ BeeckerCo  
+ atiende  
+ a 
+ un  
+ gran  
+ número  
+ de  
+clientes,  
+entre  
+los  
+que  
+destacan  
+las  
+instituciones  
+bancarias
+ . 
+Una  
+ de  
+ estas  
+ instituciones  
+ requiere  
+ una  
+ solución  
+ que  
+realice  
+ la  
+ verificación  
+ automática  
+ de  
+ datos  
+ para  
+ solicitudes  
+de  
+ créditos  
+ bancarios,  
+ con  
+ el  
+ fin  
+ de  
+ reducir  
+ el  
+ tiempo  
+empleado  
+ en  
+ la  
+ revisión  
+ manual  
+ de  
+ dicha  
+ documentación
+ . 
+Debido  
+ a 
+ esto,  
+ BeeckerCo  
+ requiere  
+ el  
+ desarrollo  
+ de  
+ una  
+solución  
+ de  
+ software  
+ mediante  
+ la  
+ creación  
+ de  
+ reglas  
+ ODM  
+para  
+ realizar  
+ la  
+ verificación  
+ de  
+ datos  
+ de  
+ manera  
+automatizada
+ .
+EJEMPLO
+
+--- PAGE 32 ---
+Capítulo 1. Descripción del proyecto
+1.3 Objetivo general
+▪
+ Debe responder a las preguntas:
+–
+ ¿Qué se hace?
+–
+ ¿A través de qué?
+–
+ ¿Para qué?
+
+--- PAGE 33 ---
+Capítulo 1. Descripción del proyecto
+1.3 Objetivo general
+▪
+ Se deben evitar frases como: desarrollar una aplicación, 
+rediseñar la red interna, diseñar una campaña en redes 
+sociales o diseñar una colección.
+▪
+ Las frases anteriores describen el medio para obtener el 
+objetivo, pero no son la meta final del proyecto.
+
+--- PAGE 34 ---
+Incorrecto
+Desarrollar  
+ una  
+ aplicación  
+ o  
+ realizar  
+ mantenimiento  
+preventivo  
+y  
+correctivo  
+representa  
+el  
+medio  
+para  
+alcanzar  
+el  
+objetivo
+ .
+Correcto
+Administrar  
+ el  
+ proceso  
+ de  
+ mantenimiento  
+ de  
+ automóviles  
+de  
+ la  
+ empresa  
+ CarShield
+ , 
+ mediante  
+ una  
+ aplicación  
+ móvil  
+para  
+el  
+sistema  
+operativo  
+IOS
+ .
+Normalizar  
+ los  
+ activos  
+ tecnológicos  
+ de  
+ un  
+ cliente  
+perteneciente  
+a 
+la  
+empresa  
+Sabre  
+Travel  
+Network,  
+mediante  
+la  
+ implementación  
+ de  
+ técnicas  
+ de  
+ soporte  
+ técnico  
+preventivo  
+ y 
+ correctivo,  
+ así  
+ como  
+ la  
+ implementación  
+ de  
+métodos  
+de  
+cableado  
+estructurado  
+y 
+diseño  
+de  
+redes
+ .
+EJEMPLO
+
+--- PAGE 35 ---
+Incorrecto
+Desarrollar  
+ una  
+ colección  
+ de  
+ vestidos  
+ de  
+ noche  
+ para  
+ la  
+marca  
+Matus
+ .
+Correcto
+Promover  
+las  
+prendas  
+de  
+la  
+marca  
+Matus  
+mediante  
+la  
+ creación  
+ de  
+ una  
+ colección  
+ de  
+ vestidos  
+ de  
+ noche  
+para  
+su  
+presentación  
+en  
+una  
+pasarela
+ .
+EJEMPLO
+
+--- PAGE 36 ---
+Capítulo 1. Descripción del proyecto
+1.4 Objetivos específicos
+▪
+ Fragmentar el objetivo general en 
+ metas
+ , con la 
+intención de cumplirlo.
+▪
+ Estos objetivos deben tener un orden cronológico que 
+siga el proceso de generación de entregables.
+▪
+ Se colocan tantos como sea necesario. Se sugiere 
+colocar 
+ al menos 3
+ .
+
+--- PAGE 37 ---
+Administrar el proceso de mantenimiento de automóviles 
+de la empresa CarShield, mediante una aplicación móvil 
+para el sistema operativo iOS.
+1.
+ Diseñar  
+ la  
+ base  
+ de  
+ datos  
+ que  
+ utilizará  
+ la  
+ aplicación  
+ y 
+definir  
+ los  
+ métodos  
+ de  
+ acceso  
+ a 
+ datos  
+ mediante  
+ la  
+implementación  
+de  
+servicios  
+Web  
+REST
+ .
+2.
+ Implementar  
+ los  
+ módulos  
+ de  
+ control  
+ de  
+ automóviles,  
+planes,  
+ pagos  
+ y 
+ localización  
+ para  
+ los  
+ servicios  
+ a 
+ domicilio  
+que  
+incluye  
+el  
+proceso  
+de  
+mantenimiento
+ .
+3.
+ Definir  
+ e 
+ implementar  
+ los  
+ reportes  
+ requeridos  
+ por  
+ la  
+empresa  
+ para  
+ realizar  
+ el  
+ seguimiento  
+ de  
+ las  
+ acciones  
+ de  
+mantenimiento  
+planificadas  
+y 
+finalizadas
+ .
+EJEMPLO
+
+--- PAGE 38 ---
+Normalizar los activos tecnológicos de un cliente 
+perteneciente a la empresa Sabre Travel Network, mediante la 
+implementación de técnicas de soporte técnico preventivo y 
+correctivo, así como la implementación de métodos de 
+cableado estructurado y diseño de redes.
+1.
+ Implementar  
+ un  
+ modelo  
+ de  
+ red  
+ que  
+ se  
+ ajuste  
+ a 
+ la  
+infraestructura  
+ de  
+ la  
+ empresa,  
+ utilizando  
+ herramientas  
+ de  
+diseño  
+ de  
+ redes,  
+ análisis,  
+ diagnóstico  
+ y 
+ herramientas  
+ para  
+ la  
+implementación  
+de  
+cableado  
+estructurado
+ .
+2.
+ Realizar  
+un  
+proceso  
+de  
+mantenimiento  
+correctivo  
+y 
+preventivo  
+a 
+ 16 
+ equipos  
+ pertenecientes  
+ a 
+ la  
+ empresa  
+ utilizando  
+herramientas  
+ de  
+ análisis,  
+ diagnóstico  
+ y 
+ corrección  
+ de  
+ errores  
+así  
+ como  
+ la  
+ utilización  
+ de  
+ utilidades  
+ y 
+ software,  
+ que  
+ ayuden  
+ al  
+funcionamiento  
+ diario  
+ de  
+ cada  
+ equipo  
+ sin  
+ la  
+ necesidad  
+ de  
+ la  
+intervención  
+del  
+usuario
+ .
+EJEMPLO
+
+--- PAGE 39 ---
+Capítulo 1. Descripción del proyecto
+1.5 Justificación
+▪
+ Debe responder a la pregunta: ¿por qué es necesario el 
+proyecto y qué beneficios tiene la empresa?
+
+--- PAGE 40 ---
+Debido  
+ a 
+ la  
+ falta  
+ de  
+ una  
+ aplicación  
+ para  
+ el  
+ sistema  
+operativo  
+ iOS,  
+ se  
+ ha  
+ generado  
+ una  
+ perdida  
+ tanto  
+ en  
+ el  
+margen  
+ de  
+ mercado  
+ orientado  
+ a 
+ ese  
+ sistema  
+ operativo  
+como  
+ en  
+ la  
+ eficiencia  
+ de  
+ la  
+ compañía  
+ en  
+ los  
+ procesos  
+relacionados  
+ con  
+ el  
+ control  
+ de  
+ autos,  
+ planes,  
+ pagos,  
+ y 
+localización  
+para  
+el  
+servicio  
+a 
+domicilio
+ .
+Con  
+ el  
+ desarrollo  
+ de  
+ la  
+ aplicación  
+ móvil  
+ para  
+ la  
+ plataforma  
+iOS  
+ propuesta,  
+ se  
+ pretende  
+ mitigar  
+ la  
+ pérdida  
+ del  
+ margen  
+de  
+mercado  
+e 
+incrementar  
+satisfacción  
+de  
+los  
+clientes
+ .
+EJEMPLO
+
+--- PAGE 41 ---
+Capítulo 1. Descripción del proyecto
+1.6 Alcances
+▪
+ Define exactamente lo que se realiza y lo que no.
+▪
+ Se recomienda colocarlos en viñetas.
+1.7 Restricciones
+▪
+ Tiempo, costo, riesgos, calidad, etc.
+▪
+ Incluye las restricciones inherentes a la infraestructura 
+de la empresa.
+
+--- PAGE 42 ---
+Alcances
+▪
+ El desarrollo del sistema incluirá los módulos de 
+gestión de personal, notificación de asignaciones y 
+control de postulaciones.
+▪
+ Los usuarios finales contarán con un manual de 
+usuario para manipular el sistema pero no 
+recibirán capacitación sobre los módulos 
+desarrollados.
+EJEMPLO
+
+--- PAGE 43 ---
+Restricciones
+▪
+ El acceso al servidor de la empresa se encuentra 
+restringido a un horario de 10:00 a 14:00hrs para la 
+realización de pruebas.
+▪
+ El sistema operativo del servidor de la empresa es 
+Windows Server 2012 y el servidor de base de 
+datos es MySQL 5.7, por lo que el desarrollo sólo 
+considerará estas especificaciones para el entorno 
+de producción.
+EJEMPLO
+
+--- PAGE 44 ---
+Capítulo 2. Marco de referencia
+2.1 Principios teóricos, metodologías y herramientas
+2.2 Propuesta de solución
+
+--- PAGE 45 ---
+Capítulo 2. Marco de referencia
+Mínimo 10 hojas, máximo 15.
+Al menos 10 referencias.
+Mínimo 
+ 5 
+referencias 
+ de libros
+ , el resto puede tomar de 
+otras 
+ fuentes confiables
+ .
+Se sugiere utilizar 
+ Google 
+ Scholar  
+para la búsqueda de 
+fuentes para referenciar.
+Este capítulo 
+ NO  
+debe ser un 
+ glosario de conceptos
+ .
+
+
+--- PAGE 46 ---
+Capítulo 2. Marco de referencia
+▪
+ En este capítulo, es necesario que bajo los títulos de 
+nivel 2 (los que tienen dos números, como 2.1), se 
+coloque una introducción o descripción breve del tema. 
+Con este se evita tener múltiples títulos juntos y da 
+mejor compresión del texto.
+
+
+--- PAGE 47 ---
+Capítulo 2. Marco de referencia
+2.1 Principios teóricos, metodologías y herramientas
+▪
+ Deberá contener:
+–
+ Subtítulos que agrupen principios teóricos, metodologías y 
+herramientas tecnológicas existentes para el desarrollo del 
+proyecto. 
+•
+ Los subtítulos de principios teóricos están considerados para incluir la 
+teoría que se debe conocer y comprender previamente para la 
+realización del proyecto de estadía, normalmente fuera del área de 
+experiencia del estudiante.
+•
+ Para los subtítulos de metodologías y herramientas, es necesario colocar 
+al menos tres opciones por cada subtítulo, una de las cuáles se usará 
+para realizar el proyecto.
+
+--- PAGE 48 ---
+Capítulo 2. Marco de referencia
+2.1 Principios teóricos, metodologías y herramientas
+▪
+ Deberá contener:
+–
+ Trabajos o productos comerciales relacionados con el proyecto. 
+No es necesario que incluyan todas las áreas que lo componen, 
+pueden ser trabajos que reflejan sólo una parte del proyecto 
+completo.
+Es posible utilizar estos trabajos para que el alumno obtenga 
+un contexto ampliado del entorno en el que desarrollará su 
+proyecto. 
+
+--- PAGE 49 ---
+Ejemplo de desarrollo de software
+2.1.1 Herramientas de desarrollo
+2.1.2 Gestión de bases de datos
+2.1.3 Mecanismos para la gestión de pagos en línea
+2.1.4 Trabajos relacionados
+Ejemplo de infraestructura de redes
+2.1.1 Elementos de diseño para una topología
+2.1.2 Estándares para implementar modelos de red
+2.1.3 Trabajos relacionados
+EJEMPLO
+
+--- PAGE 50 ---
+Ejemplo para diseño de moda
+2.1.1 Materiales textiles
+2.1.2 Siluetas
+2.1.3 Software para la creación de patrones
+EJEMPLO
+
+--- PAGE 51 ---
+2.1.2 Software para modelado 3D
+3DS Max
+3DS Max es un software especializado en modelado 
+y animación 3D, cuyo principal uso radica en el área 
+de videojuegos.
+Como se puede observar, los títulos de 4º nivel no 
+llevan numeración, pero se siguen considerando 
+como títulos para efectos de formato.
+EJEMPLO
+
+--- PAGE 52 ---
+Capítulo 2. Marco de referencia
+2.1 Principios teóricos, metodologías y herramientas
+▪
+ No deben incluirse los logos, interfaces y otras imágenes 
+de herramientas, tecnologías, etc. 
+ El asesor podrá 
+decidir 
+ su inclusión 
+ siempre y cuando sea relevante 
+para la explicación del marco de referencia del reporte.
+
+--- PAGE 53 ---
+Capítulo 2. Marco de referencia
+2.2 Propuesta de solución
+▪
+ Describir la propuesta de solución planteada 
+fundamentando la elección de herramientas, 
+tecnologías y métodos con base en lo analizado en la 
+sección anterior. 
+▪
+ Debe incluir la viabilidad del proyecto.
+
+--- PAGE 54 ---
+Capítulo 3. Desarrollo
+3.1 Inicio
+3.2 Planeación
+3.3 Ejecución
+3.4 Control
+3.5 Cierre
+Por su naturaleza, este capítulo debe ser más extenso 
+que el capítulo 2.
+
+--- PAGE 55 ---
+Capítulo 3. Desarrollo
+3.1 Inicio
+▪
+ Describir las acciones realizadas para iniciar con el 
+proyecto.
+▪
+ Generalmente describe la reunión inicial con el asesor 
+empresarial con la que se genera el 
+ Project 
+ Charter
+ .
+▪
+ Debe incluir a los involucrados en el proyecto.
+
+--- PAGE 56 ---
+Capítulo 3. Desarrollo
+3.2 Planeación
+▪
+ Describir las acciones realizadas para planificar el 
+proyecto.
+▪
+ Debe contener como mínimo un documento que defina 
+los 
+ requerimientos del proyecto 
+ y un 
+ cronograma de 
+actividades  
+(o 
+ diagrama de Gantt
+ ) que describa el 
+tiempo de duración y entregables.
+
+--- PAGE 57 ---
+Capítulo 3. Desarrollo
+3.2 Planeación
+▪
+ Debe cumplir mínimamente con los dos documentos 
+anteriores más los mostrados en las diapositivas 57 a 62 
+de acuerdo con la carrera y tipo de proyecto.
+▪
+ De acuerdo con el tipo de proyecto específico, el asesor 
+universitario puede definir documentos adicionales.
+
+--- PAGE 58 ---
+Capítulo 3. Desarrollo
+▪
+ 3.2 Planeación
+▪
+ Para software y redes
+–
+ Representación conceptual (software) 
+–
+ Diseño lógico y físico de la red (redes)  
+–
+ Estructura del desglose del trabajo
+–
+ Análisis de riesgos
+
+--- PAGE 59 ---
+Capítulo 3. Desarrollo
+▪
+ 3.2 Planeación
+▪
+ Para diseño digital (proyecto de publicidad)
+–
+ Brainstorming
+–
+ Público objetivo (segmentación de mercado)
+–
+ Estrategias de medios (selección el medio de difusión)
+
+--- PAGE 60 ---
+Capítulo 3. Desarrollo
+▪
+ 3.2 Planeación
+▪
+ Para diseño digital (proyecto de producción audiovisual)
+–
+ En el Diagrama de Gantt se deberán programar las fases de 
+Preproducción, Producción y Postproducción.
+–
+ Plan de rodaje: Planifica los días de rodaje, detallar qué se 
+graba cada día.
+–
+ Fragmento de guion.
+–
+ Fragmento de guion técnico.
+–
+ Fragmento de storyboard o 
+ thumbnails
+ .
+–
+ Plan de producción: Lista de escenas por día, equipo necesario 
+por escena, transporte y logística.
+
+--- PAGE 61 ---
+Capítulo 3. Desarrollo
+▪
+ 3.2 Planeación
+▪
+ Para diseño digital (proyecto de animación 2D y 3D)
+–
+ Descripción de la  
+narrativa.
+–
+ Fragmento de guion literario.
+–
+ Fragmento de guion técnico.
+–
+ Fragmento de storyboard o 
+ thumbnails
+ .
+
+--- PAGE 62 ---
+Capítulo 3. Desarrollo
+▪
+ 3.2 Planeación
+▪
+ Para diseño y moda
+–
+ Investigación de producto
+–
+ Tech  
+pack que incluye: trazo plano, ficha técnica y ficha creativa
+
+--- PAGE 63 ---
+Capítulo 3. Desarrollo
+3.3 Ejecución
+▪
+ Describir paso a paso las acciones realizadas para 
+desarrollar el proyecto. Estas acciones deben tener un 
+orden cronológico coherente. Similar a un tutorial.
+▪
+ Normalmente escrito en pasado, distinguiendo los 
+elementos del estado actual (escrito en presente) y 
+aquellos que se tendrán como resultado de una acción 
+(escritos en futuro). 
+
+--- PAGE 64 ---
+El  
+ sistema  
+ actual  
+ cuenta  
+ con  
+ un  
+ mecanismo  
+basado  
+ en  
+ servicios  
+ SOAP,  
+ por  
+ lo  
+ que  
+ se  
+ realizó  
+ la  
+definición  
+ de  
+ nuevos  
+ servicios  
+ basados  
+ en  
+ REST  
+considerando  
+ que  
+ se  
+ deberá  
+ tener  
+ conexión  
+ a  
+sistemas  
+nuevos
+ .
+EJEMPLO
+
+--- PAGE 65 ---
+Capítulo 3. Desarrollo
+3.3 Ejecución
+▪
+ Si se va a redactar un 
+procedimiento con pasos que 
+generen un resultado de inicio a fin, 
+se debe asegurar que la descripción 
+de un paso sea lo 
+ suficientemente 
+extensa para 
+ justificar la inclusión 
+de una imagen.
+▪
+ Se debe evitar colocar párrafos muy 
+cortos e intercalarlos con imágenes.
+
+--- PAGE 66 ---
+Capítulo 3. Desarrollo
+3.4 Control
+▪
+ Describir las acciones realizadas para llevar el control del 
+proyecto.
+▪
+ Los elementos varían en este punto. Se pueden colocar 
+elementos como:
+–
+ Descripción de reuniones periódicas para el seguimiento del 
+proyecto.
+–
+ Seguimiento del proyecto considerando la planeación de 
+actividades en comparación con el avance real.
+–
+ Cambios en el proyecto.
+–
+ Seguimiento de riesgos.
+
+--- PAGE 67 ---
+Capítulo 3. Desarrollo
+3.5 Cierre
+▪
+ Describir las acciones realizadas para concluir el 
+proyecto de manera formal.
+▪
+ Debe incluir:
+–
+ Minuta de reunión de entrega.
+–
+ Descripción de los entregables del proyecto al cliente.
+–
+ Aceptación del cliente o carta de liberación.
+
+--- PAGE 68 ---
+Capítulo 4. Conclusiones
+4.1 Cumplimiento de objetivos
+4.2 Resultados
+4.3 Contribuciones
+
+--- PAGE 69 ---
+Capítulo 4. Conclusiones
+4.1 Cumplimiento de objetivos
+▪
+ Se debe redactar una descripción que indique cómo se 
+cumplieron los objetivos (generalmente los específicos) y 
+por qué se dice que se cumplieron o no se cumplieron.
+▪
+ No es un checklist de objetivos.
+
+--- PAGE 70 ---
+Capítulo 4. Conclusiones
+4.2 Resultados
+▪
+ Describir los entregables finales, probados y en 
+operación.
+▪
+ Describir los beneficios obtenidos por la empresa como 
+resultado del proyecto. 
+▪
+ Para diseño digital y modas, se pueden incluir imágenes 
+que demuestren un antes y después, 
+ sólo si es 
+necesario
+ . 
+
+--- PAGE 71 ---
+Capítulo 4. Conclusiones
+4.3 Contribuciones
+▪
+ Describir las aportaciones a la empresa. Generalmente, 
+no medibles. Por ejemplo: 
+ se utilizó una metodología 
+nueva para el desarrollo.  
+¿Qué se utiliza ahora en la 
+empresa que no se usaba antes?
+▪
+ Describir como benefició el proyecto a la formación 
+profesional del alumno.
+▪
+ NO ESCRIBIR EN PRIMERA PERSONA.
+▪
+ Escribir en tercera persona.
+
+--- PAGE 72 ---
+Redacción y ortografía
+▪
+ Debe estar escrito en tercera persona y evitar el uso de 
+fue + adjetivo.
+–
+ No escribir: 
+ Fue necesario, fue requerido, fue desarrollado, etc.
+–
+ Utilizar: 
+ Se necesitó, se requirió, se desarrolló.
+▪
+ Se debe evitar el 
+ nosotros
+ .
+−
+ No escribir: 
+ Tuvimos, realizamos, obtendremos, etc.
+−
+ Utilizar:  
+ Se tuvo, se realizó, se obtendrá, etc.
+▪
+ TIP:  
+En Word se puede usar la búsqueda de texto con las 
+palabras 
+ nos, 
+ mos
+ , 
+nuestr  
+o 
+ nosotr  
+para buscar posibles 
+ocurrencias.
+
+--- PAGE 73 ---
+Redacción y ortografía
+▪
+ Revisar acentuación del documento (F7 con Word) y 
+prestar especial atención en verbos escritos en pasado y 
+futuro.
+▪
+ Redactar el texto procurando utilizar enunciados cortos. 
+Generalmente se hace un uso excesivo de comas en 
+lugares erróneos. Para verificar la necesidad de un 
+punto, solicitar:
+▪
+ Lee los párrafos en voz alta. Si durante la lectura te falta el 
+aire para terminar, es posible evidencia de que requieres un 
+punto o punto y coma.
+
+--- PAGE 74 ---
+Tamaño de los párrafos
+▪
+ No existe una norma establecida sobre la longitud o el 
+número de enunciados que debe tener un párrafo.
+▪
+ Lo ideal es que los párrafos no sean tan extensos que 
+dificulten la lectura ni tan breves que puedan agruparse 
+con el anterior o con el siguiente.
+▪
+ Quedará a consideración del asesor la longitud de 
+estos.
+
+--- PAGE 75 ---
+Numeración y Viñetas
+▪
+ Se prefieren las viñetas sobre la numeración, salvo 
+cuando sea necesario indicar un orden.
+▪
+ NO se deben colocar saltos de línea entre numeración o 
+viñetas. 
+ Esto se debe observar a detalle
+ , ya que se 
+abusa de ello con el fin de obtener hojas adicionales
+ .
+▪
+ Se debe colocar un salto de línea antes de iniciar el 
+listado con las viñetas.
+
+--- PAGE 76 ---
+Referencias
+▪
+ Las referencias se deben incluir en el texto y seguir el 
+formato 
+ APA que utiliza Microsoft Word
+ . Para ello, se 
+deben utilizar las herramientas para la gestión de 
+referencias que proporciona el editor. 
+▪
+ Ver los vídeos:
+–
+ Agregar referencias de libro y actualizarlas
+ .
+–
+ Agregar referencias de documentos de sitios Web
+ .
+▪
+ Se deberá evitar el plagio. Evitar el texto copiado y 
+pegado. Si no hubiese otra opción, referenciarlo 
+correctamente. Es preferible parafrasear o escribir con 
+palabras propias.
+
+
+--- PAGE 77 ---
+Referencias
+▪
+ Referencia parafraseada:  
+comunica el mensaje del 
+autor original con palabras propias y conservando el 
+sentido en cuanto a organización, continuidad y 
+coherencia. Generalmente, se inicia con una frase 
+introductoria (así como, por tanto, de acuerdo con, 
+según, etc.)
+De acuerdo con (Salazar, 2018), un programa 
+computacional aplicado (PCA) se encarga de resolver un 
+problema trivial en el campo...
+
+--- PAGE 78 ---
+Referencias
+▪
+ Referencia textual: 
+ es una cita fiel del texto original de 
+un autor, palabra por palabra. El texto debe ponerse 
+entre comillas, acompañados de la referencia.
+Para comprender los ejes corporales del cuerpo 
+humano, 
+ "
+se han concebido planos imaginarios de 
+referencia que atraviesan el cuerpo de forma que unos 
+son perpendiculares a otros
+ " 
+(
+Palastanga
+ , Field & 
+Soames
+ , 2000).
+
+--- PAGE 79 ---
+Referencias
+▪
+ Las referencias deben tomarse de sitios confiables.
+▪
+ Debe priorizarse la referencia de elementos obtenidos 
+de libros, enciclopedias, artículos científicos, artículos de 
+revistas académicas, entre otros.
+▪
+ Los documentos o sitios 
+ Web  
+deben ser confiables, de 
+entidades reconocidas como expertos o de renombre en 
+el área.
+▪
+ Si se trata de una 
+ entrada de blog
+ , debe tratarse de una 
+persona reconocida 
+ en el campo (experto, no 
+necesariamente popular). Por ejemplo: Richard 
+Stallman, Bruno 
+ Munari
+ , entre otros.
+
+--- PAGE 80 ---
+Referencias
+▪
+ Las referencias deben contar con fecha de publicación.
+▪
+ Si quieres citar texto que no cuenta con fecha de 
+publicación, debes buscar otra fuente de información que si 
+lo tenga.
+▪
+ Si un texto no cuenta con fecha, ya revisaste la confiabilidad 
+de la fuente y tu asesor te autoriza a utilizarla, deberás 
+colocar solamente el año actual como fecha de publicación.
+▪
+ Para referencias de 
+ documentos de sitios Web
+ , se debe 
+tener la 
+ fecha de publicación  
+y la 
+ fecha de consulta
+ . Los 
+meses deben colocarse como texto en minúsculas.
+▪
+ En resumen, 
+ no deben existir referencias con la leyenda 
+s.f.
+
+--- PAGE 81 ---
+Imágenes y tablas
+▪
+ Si se añade una imagen es porque:
+▪
+ ayuda a la compresión del texto 
+ y debe describirse.
+▪
+ el lector puede 
+ distinguir el texto y formas 
+ que incluye la imagen.
+▪
+ es necesaria y 
+ no se repite 
+ en algún otro lugar del documento.
+▪
+ El 
+ tamaño de las imágenes  
+en el reporte quedará 
+ a 
+consideración del asesor universitario
+ , mismo que validará 
+que sean necesarias y no se abuse de ellas para ocupar 
+espacio.
+▪
+ Es válido colocar dos imágenes seguidas siempre que sea 
+necesario para mantener el correcto formato del documento. 
+Se debe verificar que no se abuse de esto
+ .
+
+--- PAGE 82 ---
+Imágenes y tablas
+▪
+ En ocasiones, existen imágenes con poca 
+anchura que, al colocarlas una sobre otra, 
+desperdician mucho espacio en blanco en las 
+páginas.
+
+
+--- PAGE 83 ---
+Imágenes y tablas
+▪
+ En estos escenarios, las imágenes deben colocarse de 
+forma horizontal en la misma línea. Su título deberá 
+describir ambas imágenes. Por ejemplo:
+
+
+--- PAGE 84 ---
+Imágenes y tablas
+▪
+ Cuando se tienen tablas grandes, que excedan el 
+margen horizontal u ocupen más de una hoja (como el 
+cronograma), se seguirá uno de tres escenarios:
+1.
+ No se colocan en el contenido y se agregan como anexos.
+2.
+ Se coloca la tabla 
+ como tabla
+ , no como imagen. Para ello, es 
+probable que se deba reducir la cantidad de columnas a 
+mostrar. Para el cronograma puede ser: tarea, fecha de inicio 
+y fecha de fin.
+3.
+ Se coloca una imagen de un fragmento de la tabla. En esta 
+imagen debe poder distinguirse el texto y las formas. La tabla 
+en extenso se colocará como anexo.
+
+--- PAGE 85 ---
+Imágenes y tablas
+▪
+ Las imágenes y tablas NO deben colocarse en cuadros 
+de texto o con diseño flotante (no debe poder arrastrarse 
+con el mouse sobre el documento). Deben colocarse en 
+línea con el texto.
+▪
+ Las imágenes y las tablas deben estar referenciadas en 
+el texto utilizando la herramienta de referencias 
+cruzadas de Word. 
+ No es válido hacerlo a mano.
+▪
+ Por ejemplo: 
+ en la Figura 2.1 se puede observar el 
+funcionamiento paso a paso del algoritmo de búsqueda 
+Bubble Sort para un arreglo de datos numéricos 
+aleatorios.
+
+--- PAGE 86 ---
+Imágenes y tablas
+▪
+ Para insertar referencia cruzada, ver el vídeo: 
+ Insertar 
+referencia cruzada
+▪
+ No debe haber referencias de figuras o tablas en 
+paréntesis como (ver Figura 1.1) o (Figura 1.1). Las 
+referencias deben colocarse con una explicación de la 
+figura.
+▪
+ El orden de las imágenes con respecto al texto donde se 
+menciona queda 
+ a decisión del asesor universitario
+ . Es 
+decir, la imagen puede colocarse antes o después del 
+texto que la menciona en beneficio del diseño editorial 
+del reporte.
+
+
+--- PAGE 87 ---
+Imágenes y tablas
+▪
+ Si una imagen no fue de creación propia, es necesario 
+agregar la referencia al título de las imágenes.
+Figura 3.20 Gráfica de candidatos al mismo trabajo (Salazar, 2018)
+
+--- PAGE 88 ---
+Imágenes y tablas
+▪
+ El rótulo y número, en el título de las imágenes, debe 
+usar el estilo 
+ descripción  
+(sin cursivas o negritas). 
+▪
+ El título de las tablas se coloca en la parte superior del 
+encabezado, también con el estilo 
+ descripción  
+(sin 
+cursivas o negritas).
+
+
+--- PAGE 89 ---
+Imágenes y tablas
+▪
+ Los títulos de imágenes o tablas no deben estar 
+contenidos entre comillas, tener punto después del 
+rótulo o número y se deben colocar 
+ sin punto  
+final
+ .
+▪
+ Por ejemplo:
+Figura 2.1 Tipografía para la imagen corporativa
+Sin punto en estos dos lugares
+
+--- PAGE 90 ---
+Imágenes y tablas
+▪
+ Ver los vídeos:
+▪
+ Opción para insertar título de imagen si el rótulo Figura 
+ nunca  
+se ha utilizado previamente.
+▪
+ Agregar título a imagen, si NO existe el rótulo de Figura
+▪
+ Opciones para insertar título de imagen si el rótulo Figura ya se 
+ha utilizado anteriormente.
+▪
+ Opción 1. Agregar título a imagen
+▪
+ Opción 2. Agregar título a imagen, si existe el rótulo de Figura
+▪
+ Actualizar índice de figuras
+
+
+--- PAGE 91 ---
+Imágenes y tablas
+▪
+ No debe existir  
+algún salto de línea entre la imagen y su 
+título de imagen.
+▪
+ Deben cortarse los espacios en blanco alrededor de la 
+imagen.
+
+
+--- PAGE 92 ---
+Fechas importantes
+Evento
+ Fecha
+Entrega del capítulo 1
+ 16 de enero
+Entrega del capítulo 2
+ 6 de febrero
+Entrega del capítulo 3
+ 6 de marzo
+Entrega del capítulo 4
+ 9 de abril
+Entrega de reportes
+ 17 de abril
+Revisión interna
+ 22 de abril al 29 de abril
+
+--- PAGE 93 ---
+LINEAMIENTOS PARA EL 
+REPORTE DE ESTADÍAS
+ENERO  
+- 
+A
+ BRIL  
+202
+ 6
+6 DE ENERO AL 17 DE ABRIL DE 2026
+
+

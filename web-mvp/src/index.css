@@ -1,0 +1,59 @@
+:root {
+  --sky-blue: #80b0d0;
+  --ocean-blue: #3e78b2;
+  --dino-green: #2f8f46;
+  --deep-green: #104020;
+  --volcano-orange: #f28b24;
+  --sun-yellow: #ffd33d;
+  --purple-rock: #8e5e9f;
+  --coral-red: #d9412f;
+  --paper: #fffaf2;
+  --ink: #152238;
+  --text: #4b5563;
+  --soft-shadow: 0 1.1rem 2.8rem rgba(21, 34, 56, 0.13);
+  --font-display: 'Trebuchet MS', 'Arial Rounded MT Bold', system-ui, sans-serif;
+  --font-body: 'Segoe UI', system-ui, sans-serif;
+
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    linear-gradient(rgba(47, 143, 70, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 143, 70, 0.035) 1px, transparent 1px),
+    var(--paper);
+  background-size: 2rem 2rem;
+  margin: 0;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 0.25rem solid var(--sun-yellow);
+  outline-offset: 0.25rem;
+}

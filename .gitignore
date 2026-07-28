@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+web-mvp/node_modules/
+
+# Build outputs
+dist/
+web-mvp/dist/
+
+# Environment files
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary files
+tmp/

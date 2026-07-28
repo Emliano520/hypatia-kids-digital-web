@@ -25,3 +25,8 @@ pnpm-debug.log*
 
 # Temporary files
 tmp/
+
+# Local source material and academic report files
+contenido-revista/
+reporte-estadias/
+web/assets/pages/

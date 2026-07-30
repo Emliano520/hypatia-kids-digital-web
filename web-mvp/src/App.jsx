@@ -1,32 +1,95 @@
-import { useMemo, useState } from 'react'
-import { featuredSection, sections } from './data/sections'
+﻿import { Link, Route, Routes } from 'react-router-dom'
+import dinosaurHero from './assets/dinosaur-hero.svg'
+import extinctionHero from './assets/extinction-hero.svg'
+import livingScienceHero from './assets/living-science-hero.svg'
+import pangeaHero from './assets/pangea-hero.svg'
+import paleontologyHero from './assets/paleontology-hero.svg'
+import {
+  dinosaurPage,
+  extinctionPage,
+  livingSciencePage,
+  pangeaPage,
+  paleontologyPage,
+  sections,
+} from './data/sections'
 import './App.css'
 
-function App() {
-  const [selectedSectionId, setSelectedSectionId] = useState(featuredSection.id)
+const pageConfig = {
+  dinosaurios: {
+    data: dinosaurPage,
+    image: dinosaurHero,
+    imageAlt: 'Ilustración infantil de dinosaurios en un paisaje prehistórico',
+    variant: 'green',
+  },
+  extincion: {
+    data: extinctionPage,
+    image: extinctionHero,
+    imageAlt:
+      'Ilustración infantil de un asteroide cruzando el cielo sobre un paisaje prehistórico',
+    variant: 'orange',
+  },
+  paleontologia: {
+    data: paleontologyPage,
+    image: paleontologyHero,
+    imageAlt:
+      'Ilustración infantil de una excavación paleontológica con fósiles y una lupa',
+    variant: 'purple',
+  },
+  pangea: {
+    data: pangeaPage,
+    image: pangeaHero,
+    imageAlt:
+      'Ilustración infantil del planeta Tierra con continentes tipo rompecabezas y capas geológicas',
+    variant: 'blue',
+  },
+  cienciaViva: {
+    data: livingSciencePage,
+    image: livingScienceHero,
+    imageAlt:
+      'Ilustración infantil con células, ADN, ajolote, plantas y microorganismos',
+    variant: 'yellow',
+  },
+}
 
-  const selectedSection = useMemo(
-    () =>
-      sections.find((section) => section.id === selectedSectionId) ??
-      featuredSection,
-    [selectedSectionId],
+function Topbar() {
+  return (
+    <nav className="topbar" aria-label="Navegación principal">
+      <Link className="brand" to="/" aria-label="Hypatia Kids Digital">
+        <span className="brand-mark">H</span>
+        <span>
+          Hypatia Kids
+          <strong>Digital</strong>
+        </span>
+      </Link>
+      <div className="topbar-actions">
+        <Link className="topbar-link" to="/#secciones">
+          Explorar secciones
+        </Link>
+        <Link className="topbar-link topbar-link-strong" to="/secciones/dinosaurios">
+          Dinosaurios
+        </Link>
+        <Link className="topbar-link topbar-link-strong" to="/secciones/extincion">
+          Extinción
+        </Link>
+        <Link className="topbar-link topbar-link-strong" to="/secciones/paleontologia">
+          Paleontología
+        </Link>
+        <Link className="topbar-link topbar-link-strong" to="/secciones/pangea">
+          Pangea
+        </Link>
+        <Link className="topbar-link topbar-link-strong" to="/secciones/ciencia-viva">
+          Ciencia viva
+        </Link>
+      </div>
+    </nav>
   )
+}
 
+function HomePage() {
   return (
     <main className="app-shell">
       <header className="hero">
-        <nav className="topbar" aria-label="Navegación principal">
-          <a className="brand" href="#inicio" aria-label="Hypatia Kids Digital">
-            <span className="brand-mark">H</span>
-            <span>
-              Hypatia Kids
-              <strong>Digital</strong>
-            </span>
-          </a>
-          <a className="topbar-link" href="#secciones">
-            Explorar secciones
-          </a>
-        </nav>
+        <Topbar />
 
         <section id="inicio" className="hero-grid">
           <div className="hero-copy">
@@ -41,9 +104,9 @@ function App() {
               <a className="button button-primary" href="#secciones">
                 Ver secciones
               </a>
-              <a className="button button-secondary" href="#dinosaurios">
+              <Link className="button button-secondary" to="/secciones/dinosaurios">
                 Empezar con dinosaurios
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -68,19 +131,17 @@ function App() {
           <p className="kicker">Cinco caminos para explorar</p>
           <h2>Secciones del MVP</h2>
           <p>
-            La web presenta contenido educativo resumido y la app usará estas
-            mismas secciones como entrada al ecosistema.
+            Cada tarjeta presenta un tema de la revista. Ya puedes explorar las
+            cinco páginas completas del MVP usando una navegación clara y
+            consistente.
           </p>
         </div>
 
         <div className="sections-grid">
           {sections.map((section) => (
-            <button
+            <article
               className={`section-card section-card-${section.color}`}
               key={section.id}
-              type="button"
-              onClick={() => setSelectedSectionId(section.id)}
-              aria-pressed={section.id === selectedSection.id}
             >
               <span className="section-icon" aria-hidden="true">
                 {section.icon}
@@ -90,26 +151,18 @@ function App() {
                 <strong>{section.title}</strong>
                 <span>{section.summary}</span>
               </span>
-            </button>
+              {section.available ? (
+                <Link className="section-action" to={section.path}>
+                  Ver más información
+                </Link>
+              ) : (
+                <span className="section-action section-action-disabled">
+                  Próximamente
+                </span>
+              )}
+            </article>
           ))}
         </div>
-      </section>
-
-      <section
-        id={selectedSection.id}
-        className={`content-panel content-panel-${selectedSection.color}`}
-      >
-        <div>
-          <p className="kicker">{selectedSection.eyebrow}</p>
-          <h2>{selectedSection.title}</h2>
-          <p className="section-summary">{selectedSection.summary}</p>
-        </div>
-
-        <article className="reading-card">
-          {selectedSection.content.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
-          ))}
-        </article>
       </section>
 
       <section className="app-bridge">
@@ -121,11 +174,107 @@ function App() {
             podrá invitarlo a visitar esta web para aprender más sobre el tema.
           </p>
         </div>
-        <a className="button button-primary" href="#dinosaurios">
+        <Link className="button button-primary" to="/secciones/dinosaurios">
           Ver contenido de dinosaurios
-        </a>
+        </Link>
       </section>
     </main>
+  )
+}
+
+function TopicPage({ pageKey }) {
+  const config = pageConfig[pageKey]
+  const page = config.data
+
+  return (
+    <main className={`app-shell topic-${config.variant}`}>
+      <header className="page-hero">
+        <Topbar />
+        <section className="topic-page-hero">
+          <div className="topic-page-copy">
+            <Link className="back-link" to="/">
+              ← Volver al inicio
+            </Link>
+            <p className="kicker">{page.eyebrow}</p>
+            <h1>{page.title}</h1>
+            <p>{page.intro}</p>
+          </div>
+          <img className="topic-hero-image" src={config.image} alt={config.imageAlt} />
+        </section>
+      </header>
+
+      <section className="topic-blocks">
+        {page.blocks.map((block) => (
+          <article className="info-block" key={block.title}>
+            <span className="info-icon" aria-hidden="true">
+              {block.icon}
+            </span>
+            <div>
+              <h2>{block.title}</h2>
+              <p>{block.text}</p>
+            </div>
+          </article>
+        ))}
+      </section>
+
+      <section className="curious-section">
+        <div className="section-heading">
+          <p className="kicker">Datos curiosos</p>
+          <h2>{page.factsTitle}</h2>
+          <p>{page.factsIntro}</p>
+        </div>
+        <div className="facts-grid">
+          {page.curiousFacts.map((fact) => (
+            <article className="fact-card" key={fact.name}>
+              <span>{fact.label}</span>
+              <h3>{fact.name}</h3>
+              <p>{fact.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="mobile-game-callout">
+        <div>
+          <p className="kicker">{page.callout.eyebrow}</p>
+          <h2>{page.callout.title}</h2>
+          <p>{page.callout.text}</p>
+        </div>
+        <Link className="button button-primary" to="/">
+          {page.callout.action}
+        </Link>
+      </section>
+    </main>
+  )
+}
+
+function NotFoundPage() {
+  return (
+    <main className="app-shell not-found">
+      <Topbar />
+      <section className="not-found-card">
+        <p className="kicker">Ruta no encontrada</p>
+        <h1>Esta expedición aún no existe</h1>
+        <p>Vuelve al inicio para seguir explorando Hypatia Kids Digital.</p>
+        <Link className="button button-primary" to="/">
+          Volver al inicio
+        </Link>
+      </section>
+    </main>
+  )
+}
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/secciones/dinosaurios" element={<TopicPage pageKey="dinosaurios" />} />
+      <Route path="/secciones/extincion" element={<TopicPage pageKey="extincion" />} />
+      <Route path="/secciones/paleontologia" element={<TopicPage pageKey="paleontologia" />} />
+      <Route path="/secciones/pangea" element={<TopicPage pageKey="pangea" />} />
+      <Route path="/secciones/ciencia-viva" element={<TopicPage pageKey="cienciaViva" />} />
+      <Route path="*" element={<NotFoundPage />} />
+    </Routes>
   )
 }
 

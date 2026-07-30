@@ -1,0 +1,42 @@
+﻿<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración infantil de extinción y asteroide</title>
+  <desc id="desc">Paisaje científico infantil con un asteroide cruzando el cielo, la Tierra, polvo, montañas y señales de cambio climático.</desc>
+  <rect width="1200" height="760" rx="54" fill="#BDEAFF"/>
+  <path d="M0 0H1200V420C1035 359 925 398 773 358C622 318 502 253 342 302C223 339 119 327 0 281V0Z" fill="#6080D0" opacity="0.38"/>
+  <circle cx="225" cy="155" r="62" fill="#FFD33D"/>
+  <circle cx="225" cy="155" r="96" fill="#FFD33D" opacity="0.16"/>
+  <path d="M966 105C884 143 809 199 751 269" stroke="#F28B24" stroke-width="46" stroke-linecap="round"/>
+  <path d="M1006 78C934 109 866 157 812 217" stroke="#FFD33D" stroke-width="24" stroke-linecap="round" opacity="0.95"/>
+  <path d="M708 319L767 217L862 286L759 348L708 319Z" fill="#8E5E9F"/>
+  <path d="M735 296L772 237L829 278L769 314L735 296Z" fill="#B57BA8"/>
+  <circle cx="791" cy="275" r="12" fill="#6050A0" opacity="0.7"/>
+  <circle cx="759" cy="303" r="8" fill="#6050A0" opacity="0.7"/>
+  <circle cx="835" cy="291" r="7" fill="#6050A0" opacity="0.7"/>
+  <path d="M0 552C153 490 281 514 424 486C584 455 688 409 858 450C983 480 1084 468 1200 432V760H0V552Z" fill="#2F8F46"/>
+  <path d="M0 610C162 560 294 584 438 562C594 538 703 557 840 590C978 624 1098 576 1200 548V760H0V610Z" fill="#104020" opacity="0.9"/>
+  <path d="M135 520L246 278L371 520H135Z" fill="#8E5E9F"/>
+  <path d="M206 366L246 278L292 366C266 381 235 383 206 366Z" fill="#F3D7FF"/>
+  <path d="M245 281C244 235 286 220 293 177C329 229 309 260 271 284" stroke="#F28B24" stroke-width="18" stroke-linecap="round"/>
+  <path d="M395 534C433 472 493 434 567 433C641 432 703 470 728 526C752 581 718 639 653 659C588 680 491 651 438 612C401 585 375 565 395 534Z" fill="#80B0D0"/>
+  <path d="M442 514C480 480 530 464 586 474" stroke="#2F8F46" stroke-width="26" stroke-linecap="round"/>
+  <path d="M560 430C591 482 635 500 705 501" stroke="#206040" stroke-width="22" stroke-linecap="round"/>
+  <path d="M489 631C530 604 581 599 640 619" stroke="#E9F7EE" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="610" cy="520" r="16" fill="white"/>
+  <circle cx="616" cy="522" r="7" fill="#152238"/>
+  <path d="M449 557C484 578 524 585 569 578" stroke="#152238" stroke-width="8" stroke-linecap="round"/>
+  <path d="M819 552C852 517 891 503 941 509C990 515 1029 542 1044 580C1007 606 956 621 905 609C866 600 837 581 819 552Z" fill="#F28B24"/>
+  <path d="M916 507L963 439L981 520" fill="#F28B24"/>
+  <circle cx="912" cy="540" r="14" fill="white"/>
+  <circle cx="918" cy="542" r="7" fill="#152238"/>
+  <path d="M840 606L802 686" stroke="#9A3A17" stroke-width="22" stroke-linecap="round"/>
+  <path d="M968 608L1006 681" stroke="#9A3A17" stroke-width="22" stroke-linecap="round"/>
+  <path d="M682 671C744 641 823 644 887 674" stroke="#E9D8A6" stroke-width="24" stroke-linecap="round"/>
+  <path d="M101 666C176 638 266 639 345 671" stroke="#E9D8A6" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="1014" cy="167" r="24" fill="white" opacity="0.9"/>
+  <circle cx="1043" cy="163" r="34" fill="white" opacity="0.9"/>
+  <circle cx="1080" cy="170" r="23" fill="white" opacity="0.9"/>
+  <rect x="1008" y="170" width="102" height="24" rx="12" fill="white" opacity="0.9"/>
+  <path d="M126 122C147 89 178 77 216 83" stroke="white" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  <path d="M102 161C125 134 158 127 195 138" stroke="white" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  <path d="M514 215C545 190 580 184 619 197" stroke="white" stroke-width="18" stroke-linecap="round" opacity="0.82"/>
+</svg>

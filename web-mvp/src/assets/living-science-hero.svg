@@ -1,0 +1,41 @@
+﻿<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración infantil de ciencia viva</title>
+  <desc id="desc">Escena científica infantil con células, ADN, ajolote, plantas y microorganismos.</desc>
+  <rect width="1200" height="760" rx="54" fill="#DFF6FF"/>
+  <circle cx="1010" cy="132" r="76" fill="#FFD33D"/>
+  <circle cx="1010" cy="132" r="118" fill="#FFD33D" opacity="0.16"/>
+  <path d="M0 535C140 478 262 506 404 477C566 444 690 403 854 443C1000 479 1100 453 1200 421V760H0V535Z" fill="#55A34F"/>
+  <path d="M0 612C159 564 288 592 430 571C604 545 720 585 870 614C1009 641 1110 595 1200 569V760H0V612Z" fill="#104020" opacity="0.85"/>
+  <circle cx="298" cy="288" r="145" fill="#FFF7E8" stroke="#F28B24" stroke-width="12"/>
+  <circle cx="298" cy="288" r="78" fill="#FFD33D" opacity="0.45" stroke="#D0A060" stroke-width="8"/>
+  <circle cx="255" cy="250" r="18" fill="#2F8F46" opacity="0.8"/>
+  <circle cx="347" cy="318" r="22" fill="#8E5E9F" opacity="0.8"/>
+  <circle cx="306" cy="370" r="16" fill="#3E78B2" opacity="0.8"/>
+  <path d="M592 185C548 222 548 278 592 315C636 352 636 408 592 445" stroke="#8E5E9F" stroke-width="22" stroke-linecap="round"/>
+  <path d="M693 185C737 222 737 278 693 315C649 352 649 408 693 445" stroke="#3E78B2" stroke-width="22" stroke-linecap="round"/>
+  <path d="M590 222H697" stroke="#F28B24" stroke-width="14" stroke-linecap="round"/>
+  <path d="M575 284H712" stroke="#FFD33D" stroke-width="14" stroke-linecap="round"/>
+  <path d="M590 348H697" stroke="#F28B24" stroke-width="14" stroke-linecap="round"/>
+  <path d="M575 410H712" stroke="#FFD33D" stroke-width="14" stroke-linecap="round"/>
+  <path d="M800 509C834 460 886 442 948 456C1015 472 1052 531 1036 590C1020 648 948 677 879 655C818 636 770 552 800 509Z" fill="#F3A4B5" stroke="#8E5E9F" stroke-width="10"/>
+  <path d="M799 530C763 515 736 531 718 560" stroke="#F3A4B5" stroke-width="28" stroke-linecap="round"/>
+  <path d="M1037 556C1073 542 1105 558 1122 590" stroke="#F3A4B5" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="890" cy="513" r="18" fill="white"/>
+  <circle cx="896" cy="516" r="8" fill="#152238"/>
+  <circle cx="966" cy="516" r="18" fill="white"/>
+  <circle cx="972" cy="519" r="8" fill="#152238"/>
+  <path d="M906 574C925 588 949 588 969 573" stroke="#152238" stroke-width="8" stroke-linecap="round"/>
+  <path d="M243 640C243 585 275 546 323 526" stroke="#2F8F46" stroke-width="18" stroke-linecap="round"/>
+  <path d="M245 640C224 593 184 566 133 558" stroke="#2F8F46" stroke-width="18" stroke-linecap="round"/>
+  <path d="M321 528C342 553 347 578 334 603" stroke="#55A34F" stroke-width="16" stroke-linecap="round"/>
+  <path d="M132 558C134 590 149 613 177 628" stroke="#55A34F" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="146" cy="206" r="34" fill="#2F8F46" opacity="0.9"/>
+  <circle cx="178" cy="179" r="16" fill="#FFD33D"/>
+  <circle cx="112" cy="268" r="22" fill="#8E5E9F" opacity="0.85"/>
+  <circle cx="962" cy="300" r="32" fill="#2F8F46" opacity="0.9"/>
+  <circle cx="1018" cy="343" r="18" fill="#F28B24" opacity="0.9"/>
+  <circle cx="903" cy="366" r="23" fill="#8E5E9F" opacity="0.9"/>
+  <path d="M138 120C178 91 229 90 276 112" stroke="white" stroke-width="20" stroke-linecap="round" opacity="0.9"/>
+  <path d="M97 168C136 139 188 138 237 160" stroke="white" stroke-width="20" stroke-linecap="round" opacity="0.9"/>
+  <path d="M775 143C820 108 875 104 930 130" stroke="white" stroke-width="20" stroke-linecap="round" opacity="0.82"/>
+</svg>

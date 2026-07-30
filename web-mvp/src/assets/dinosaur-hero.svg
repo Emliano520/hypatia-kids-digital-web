@@ -1,0 +1,41 @@
+﻿<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración infantil de dinosaurios</title>
+  <desc id="desc">Paisaje prehistórico con dinosaurios caricaturescos, volcán, fósiles y vegetación.</desc>
+  <rect width="1200" height="760" rx="54" fill="#BDEAFF"/>
+  <circle cx="960" cy="140" r="78" fill="#FFD33D"/>
+  <path d="M0 537C129 489 218 522 334 493C460 462 573 420 729 455C882 489 1010 468 1200 415V760H0V537Z" fill="#2F8F46"/>
+  <path d="M0 595C170 548 282 579 416 548C582 509 676 536 795 570C922 606 1051 561 1200 524V760H0V595Z" fill="#104020" opacity="0.88"/>
+  <path d="M842 476L928 248L1031 476H842Z" fill="#8E5E9F"/>
+  <path d="M896 333L928 248L968 333C948 348 921 349 896 333Z" fill="#F3D7FF"/>
+  <path d="M916 254C922 210 952 202 962 164C987 209 975 238 943 259" stroke="#F28B24" stroke-width="18" stroke-linecap="round"/>
+  <path d="M140 541C165 502 189 486 227 477C266 467 307 484 329 513C351 542 337 590 302 608C267 626 211 615 177 593C151 577 128 560 140 541Z" fill="#55A34F"/>
+  <path d="M298 511C344 452 408 430 478 452C546 473 585 529 570 577C555 624 497 643 428 628C361 613 271 571 298 511Z" fill="#2F8F46"/>
+  <path d="M475 457C520 426 564 408 616 407C585 432 559 461 545 500" fill="#2F8F46"/>
+  <path d="M180 596L146 681" stroke="#104020" stroke-width="28" stroke-linecap="round"/>
+  <path d="M285 603L260 688" stroke="#104020" stroke-width="28" stroke-linecap="round"/>
+  <path d="M438 624L413 704" stroke="#104020" stroke-width="30" stroke-linecap="round"/>
+  <path d="M526 600L559 685" stroke="#104020" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="237" cy="510" r="18" fill="white"/>
+  <circle cx="244" cy="512" r="8" fill="#152238"/>
+  <path d="M165 532C180 546 204 552 231 548" stroke="#152238" stroke-width="8" stroke-linecap="round"/>
+  <path d="M348 487C378 468 418 464 456 480" stroke="#9ED36A" stroke-width="18" stroke-linecap="round" opacity="0.8"/>
+  <path d="M702 563C733 510 774 494 826 505C878 515 912 559 904 604C896 650 848 678 786 665C729 653 675 610 702 563Z" fill="#F28B24"/>
+  <path d="M813 507L859 443L878 524" fill="#F28B24"/>
+  <circle cx="793" cy="541" r="15" fill="white"/>
+  <circle cx="798" cy="543" r="7" fill="#152238"/>
+  <path d="M725 618L685 688" stroke="#9A3A17" stroke-width="24" stroke-linecap="round"/>
+  <path d="M824 657L850 710" stroke="#9A3A17" stroke-width="24" stroke-linecap="round"/>
+  <path d="M866 573C900 561 934 560 965 575" stroke="#9A3A17" stroke-width="18" stroke-linecap="round"/>
+  <path d="M108 666C184 644 278 647 357 678" stroke="#E9D8A6" stroke-width="24" stroke-linecap="round"/>
+  <path d="M160 642L204 700" stroke="#E9D8A6" stroke-width="14" stroke-linecap="round"/>
+  <path d="M244 639L212 702" stroke="#E9D8A6" stroke-width="14" stroke-linecap="round"/>
+  <path d="M665 690C710 672 761 673 812 695" stroke="#E9D8A6" stroke-width="22" stroke-linecap="round"/>
+  <path d="M92 495C103 455 127 428 163 414" stroke="#104020" stroke-width="14" stroke-linecap="round"/>
+  <path d="M85 496C54 475 45 447 48 415" stroke="#104020" stroke-width="14" stroke-linecap="round"/>
+  <path d="M1045 580C1059 522 1092 488 1144 474" stroke="#104020" stroke-width="16" stroke-linecap="round"/>
+  <path d="M1038 582C998 549 990 511 1001 467" stroke="#104020" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="114" cy="148" r="34" fill="white" opacity="0.9"/>
+  <circle cx="153" cy="144" r="45" fill="white" opacity="0.9"/>
+  <circle cx="202" cy="151" r="30" fill="white" opacity="0.9"/>
+  <rect x="103" y="151" width="130" height="34" rx="17" fill="white" opacity="0.9"/>
+</svg>

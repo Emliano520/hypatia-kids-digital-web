@@ -70,12 +70,12 @@ export const dinosaurPage = {
     {
       title: 'Triásico, Jurásico y Cretácico',
       icon: '🌋',
-      text: 'Durante el Triásico, los primeros dinosaurios comenzaron a habitar la Tierra. Después llegó el Jurásico, una de las grandes épocas de los dinosaurios herbívoros. Finalmente, en el Cretácico vivieron algunos de los dinosaurios más famosos, como el Tyrannosaurus Rex y el Triceratops.',
+      text: 'Durante el Triásico aparecieron los primeros dinosaurios. Después llegó el Jurásico, cuando se diversificaron grandes dinosaurios herbívoros. Finalmente, en el Cretácico vivieron algunos de los más famosos, como Tyrannosaurus rex y Triceratops.',
     },
     {
       title: '¿Qué comían?',
       icon: '🌿',
-      text: 'No todos los dinosaurios eran iguales. Algunos eran carnívoros, como el Tyrannosaurus Rex, y otros eran herbívoros, como el Diplodocus, que comía plantas, frutos y follaje. Esta diferencia ayuda a entender cómo vivían y cómo se relacionaban con su ambiente.',
+      text: 'No todos los dinosaurios eran iguales. Algunos eran carnívoros, como Tyrannosaurus rex, y otros eran herbívoros, como Diplodocus, que comía hojas y otras partes de plantas. Esta diferencia ayuda a entender cómo vivían y cómo se relacionaban con su ambiente.',
     },
     {
       title: 'Las pistas bajo la tierra',
@@ -90,12 +90,12 @@ export const dinosaurPage = {
     {
       title: '¿Desaparecieron por completo?',
       icon: '🪶',
-      text: 'Durante mucho tiempo se pensó que sí, pero la ciencia ha mostrado algo asombroso: algunas especies de dinosaurios están relacionadas con las aves actuales. La próxima vez que veas una pluma, puedes preguntarte si estás mirando una pista de sus parientes antiguos.',
+      text: 'Los dinosaurios no avianos desaparecieron, pero un grupo sobrevivió: las aves. Por eso, cuando ves un ave actual, estás observando a un dinosaurio vivo y una pista de una historia evolutiva muy antigua.',
     },
   ],
   curiousFacts: [
     {
-      name: 'Tyrannosaurus Rex',
+      name: 'Tyrannosaurus rex',
       label: 'Carnívoro poderoso',
       text: 'Tenía dientes grandes y puntiagudos, una pista de que era un depredador muy fuerte durante el Cretácico.',
     },
@@ -172,7 +172,7 @@ export const extinctionPage = {
     {
       name: 'Las aves sobrevivieron',
       label: 'Dinosaurios vivos',
-      text: 'Muchas aves actuales están relacionadas con dinosaurios que lograron sobrevivir.',
+      text: 'Las aves actuales son el único grupo de dinosaurios que sobrevivió a aquella extinción.',
     },
   ],
   factsTitle: 'Tres pistas para recordar',
@@ -215,7 +215,7 @@ export const paleontologyPage = {
     {
       title: 'Fósiles en México y Morelos',
       icon: '🗺️',
-      text: 'En México hay registros importantes en lugares como Sonora, Chihuahua y Coahuila. En Morelos no se han encontrado dinosaurios porque esa región estuvo bajo el mar, pero sí existen fósiles de otros animales, como mamuts, camellos y caballos de la Edad de Hielo.',
+      text: 'En México hay registros importantes en lugares como Sonora, Chihuahua y Coahuila. En Morelos, muchos de los fósiles conocidos cuentan historias de antiguos ambientes marinos y de mamíferos de la Edad de Hielo, como mamuts, camellos y caballos.',
     },
     {
       title: 'Mary Anning',
@@ -230,9 +230,9 @@ export const paleontologyPage = {
       text: 'No todos los fósiles son huesos; también pueden ser huellas, conchas, dientes o marcas conservadas en roca.',
     },
     {
-      name: 'Morelos bajo el mar',
+      name: 'Fósiles de Morelos',
       label: 'Dato local',
-      text: 'Cuando vivían los dinosaurios, el territorio de Morelos estaba cubierto por agua, por eso sus fósiles cuentan otra historia.',
+      text: 'Parte del registro fósil de Morelos conserva huellas de antiguos ambientes marinos y de mamíferos de la Edad de Hielo.',
     },
     {
       name: 'Mary Anning',
@@ -330,12 +330,12 @@ export const livingSciencePage = {
     {
       title: 'Las células',
       icon: '🔬',
-      text: 'Las células son las partes más pequeñas de los seres vivos. Aunque no podamos verlas sin ayuda de instrumentos, están en plantas, animales y también en nosotros.',
+      text: 'Las células son las unidades más pequeñas capaces de realizar las funciones de la vida. Aunque no podamos ver la mayoría sin ayuda de instrumentos, forman a las plantas, a los animales y también a nosotros.',
     },
     {
-      title: 'Autótrofas y heterótrofas',
+      title: 'Autótrofos y heterótrofos',
       icon: '☀️',
-      text: 'Algunas células producen su propio alimento, como ocurre en las plantas durante la fotosíntesis. Otras necesitan obtener energía de otros seres vivos. Así la vida encuentra distintas formas de alimentarse.',
+      text: 'Algunos seres vivos producen azúcares a partir de la luz, el agua y el dióxido de carbono, como las plantas durante la fotosíntesis. Otros obtienen materia y energía al alimentarse de otros organismos.',
     },
     {
       title: 'ADN y núcleo',
@@ -362,7 +362,7 @@ export const livingSciencePage = {
     {
       name: 'El ajolote es mexicano',
       label: 'Especie especial',
-      text: 'El Ambystoma mexicanum es endémico de México y puede vivir naturalmente entre 10 y 15 años.',
+      text: 'Ambystoma mexicanum es una especie endémica de México cuyo hábitat natural se conserva en los canales y humedales de Xochimilco.',
     },
     {
       name: 'Un ecosistema dentro de ti',

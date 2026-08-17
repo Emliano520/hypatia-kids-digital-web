@@ -1,16 +1,43 @@
-# React + Vite
+# Hypatia Kids Digital
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Sitio educativo de divulgación científica inspirado en la edición núm. 03 de
+Hypatia Kids. Incluye cinco recorridos temáticos, una página de créditos y el
+enlace conceptual con la aplicación Android del proyecto.
 
-Currently, two official plugins are available:
+## Requisitos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js 20.19 o una versión compatible más reciente
+- npm 10 o posterior
 
-## React Compiler
+## Desarrollo local
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm ci
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+Vite mostrará la dirección local, normalmente `http://localhost:5173`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Verificación
+
+```bash
+npm run check
+```
+
+Este comando ejecuta el análisis estático y genera la versión de producción.
+El resultado queda en `dist/`.
+
+## Despliegue
+
+El proyecto es una aplicación React de una sola página y no necesita servidor
+propio ni variables de entorno. Las reglas incluidas conservan las rutas al
+recargar una sección directamente.
+
+Consulta [DEPLOYMENT.md](./DEPLOYMENT.md) para publicar en Cloudflare Pages,
+Vercel, Netlify o un servidor Apache.
+
+## Créditos y fuentes
+
+Los créditos editoriales seleccionados de la publicación física y las fuentes
+científicas complementarias están disponibles en la ruta `/creditos`. Las
+fotografías de referencia de la revista no se publican como archivos del sitio.
